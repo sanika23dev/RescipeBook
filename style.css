@@ -1,0 +1,239 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+    background-color:#e18dad;
+    
+}
+
+body::-webkit-scrollbar{ 
+    width: 10px;
+}
+body::-webkit-scrollbar-thumb{ 
+    background-color: rgba(99, 98, 98, 0.839);
+    border-radius: 10px;
+}
+body::-webkit-scrollbar-track{ 
+    background-color: rgb(105, 106, 106);
+}
+
+nav{ 
+
+   background-color: #8ACCD5;
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+}
+nav h1{
+    color: white;
+    font-size: 30px;
+    font-family: gilroy;
+    font-weight: 600;
+    letter-spacing: 10px;
+    text-transform: uppercase;
+}
+form{
+    display: flex;
+    justify-content: center;
+    gap:5px
+}
+form .btn{ 
+    background-color:#F8F8E1;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: rgb(10, 10, 10);
+    font-size: 20px;
+    font-family: gilroy;
+    font-weight: 600;
+    
+}
+.inputessearch{ 
+    height: 50px;
+    border-radius: 5px;
+    border: 1px solid black;
+    padding: 9px;
+    font-size: 20px;
+    font-family: gilroy;
+    font-weight: 100;
+    
+}
+/* main section js css start */
+.recipe-container{ 
+   text-align: center;
+   font-family: gilroy;
+   display: grid;
+   grid-template-columns: repeat(auto-fit,minmax(300px, 1fr));
+   gap:40px;
+   width: 80%;
+   margin: 10px auto;
+    padding: 20px;
+    place-items: center;
+}
+.recipe img{ 
+   height: 300px;
+    object-fit: cover;
+}
+h3{ 
+    font-size: 25px;
+    font-family: gilroy;
+    font-weight: 600;
+    color: rgb(21, 21, 21);
+     margin-top: 5px;
+}
+p{ 
+    margin-top: 5px;
+    font-size: 20px;
+    font-family: gilroy;
+    font-weight: 100;
+    color: rgb(21, 21, 21);
+    margin-bottom: 5px;
+}
+.recipe span{ 
+   
+    font-weight: 600;
+    color: rgb(21, 21, 21);
+}
+.recipe{ 
+    background-color: rgba(253, 250, 250, 0.873);
+    display: flex;
+    flex-direction: column;
+  border-radius: 6px;
+  box-shadow: 15px 20px 28px rgba(0, 0, 0, 0.207);
+  cursor: pointer;
+  max-width: 350px;
+  transition: transform 0.3s ease-in-out;
+  
+}
+.recipe:hover{ 
+    box-shadow: 15px 20px 28px rgba(0, 0, 0, 0.307);
+    transform: scale(1.02);
+}
+.recipe button{ 
+    background-color:#8ACCD5;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: white;
+    font-size: 15px;
+    font-family: gilroy;
+    font-weight: 200;
+    cursor: pointer;
+}
+h2{
+    font-size: 30px;
+    font-family: gilroy;
+    font-weight: 600;
+    margin-top: 10px;
+}
+.receipe-detail{ 
+    display: none;
+    position: fixed;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    background-color:#ffc1da;
+    width: 30%;
+    height: 60%;
+    border-radius: 20px;
+    overflow-y:scroll ;
+   
+}
+.receipe-detail::-webkit-scrollbar{ 
+    width: 10px;
+}
+.receipe-detail::-webkit-scrollbar-thumb{ 
+    border-radius: 15px;
+    background-color: rgba(7, 7, 7, 0.839);
+}
+.closebtn{
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    
+}
+.closebtn:hover{ 
+    background-color: rgba(255, 255, 255, 0.148);
+    border-radius: 50px;
+}
+.recipe-deatil-content{ 
+   padding:30px;
+  
+}
+.recipe-deatil-content h2{ 
+    font-size: 40px;
+    font-family: gilroy;
+    font-weight: 600;
+    color: rgb(20, 18, 18);
+    margin-bottom: 10px;
+    text-align: center;
+}
+.recipe-deatil-content h3{ 
+    font-size: 26px;
+    font-family: gilroy;
+    font-weight: 600;
+    color: rgb(14, 13, 13);
+    margin-bottom: 5px;
+}
+.recipe-deatil-content ul{ 
+   line-height: 27px;
+   font-size: 20px;
+   font-family: gilroy;
+}
+
+@media screen and (max-width: 600px){
+    nav h1{
+        font-size: 30px;
+        letter-spacing: 5px;
+    }
+    form .btn{
+        font-size: 15px;
+        padding: 5px 10px;
+    }
+    form .inputessearch{
+        font-size: 15px;
+        height: 40px;
+    }
+    form{
+        gap: 3px;
+        
+    }
+    header nav{
+        flex-direction: column;
+      
+    }
+    form .inputessearch{ 
+        width: 100%;
+        border: none;
+        outline: none;
+           
+    }
+    nav form{ 
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        margin-top: 10px;
+    }
+    form .btn{ 
+            background-color: rgba(0, 0, 139, 0.625);
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    color: white;
+    font-size: 20px;
+    font-family: gilroy;
+    font-weight: 600;
+    }
+}
